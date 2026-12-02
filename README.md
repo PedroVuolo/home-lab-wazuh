@@ -1,4 +1,4 @@
-[Leia em português](README.md)
+[Leia em português](README.pt-BR.md)
 
 # SIEM Home Lab with Wazuh
 
